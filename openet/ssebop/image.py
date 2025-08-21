@@ -1005,6 +1005,8 @@ class Image:
         ## ---------- Smoothing the FANO for Ag together starting with mixed landscape -------
 
         # 1 pixel of smoothing to the main Tc where we make use of landcovers
+        
+        # TODO LL: Reproject to 90m, followed by a 5x5 smoothing average.
         self.smooth_Tc_Layered = (
             self.tc_layered
             .focalMean(1, 'square', 'pixels')
